@@ -1,56 +1,140 @@
 # ESP32-Based Motor Health Monitoring System
 
-## Project Overview
-This project focuses on developing an IoT-based Motor Health Monitoring System using the ESP32 microcontroller. The system is designed to monitor motor health parameters such as temperature, vibration, and current.
+An IoT-based motor health monitoring system designed to monitor motor operating conditions using ESP32, temperature, vibration, and current sensors with the Blynk IoT platform.
 
-## Objectives
+## 1. Project Overview
+
+The ESP32-Based Motor Health Monitoring System aims to monitor important motor parameters such as temperature, vibration, and current.
+
+The system uses multiple sensors connected to an ESP32 microcontroller to collect motor-related data. The collected readings are intended to be displayed through the Blynk IoT platform for remote monitoring.
+
+The project aims to support early identification of abnormal motor operating conditions.
+
+## 2. Objectives
+
 - Monitor motor temperature.
-- Detect abnormal vibration.
-- Measure motor current.
-- Display sensor data through the Blynk IoT platform.
-- Support early identification of possible motor faults.
+- Measure motor vibration.
+- Monitor motor current consumption.
+- Display sensor readings through the Blynk IoT platform.
+- Identify abnormal operating conditions.
+- Provide motor ON/OFF control through a relay module.
 
-## Hardware Components
-- ESP32 Dev Module
-- MPU6050 Accelerometer and Gyroscope
-- DS18B20 Temperature Sensor
-- INA219 Current Sensor
-- Relay Module
-- DC Motor
-- Breadboard and Jumper Wires
+## 3. Hardware Components
 
-## Software and Technologies
+| Component | Purpose |
+|---|---|
+| ESP32 Dev Module | Main microcontroller |
+| DS18B20 Temperature Sensor | Temperature monitoring |
+| MPU6050 | Vibration measurement |
+| INA219 | Current measurement |
+| Relay Module | Motor switching control |
+| DC Motor | Motor under monitoring |
+| Breadboard | Circuit connections |
+| Jumper Wires | Hardware interfacing |
+
+## 4. Software and Technologies
+
 - Arduino IDE
 - Embedded C/C++
-- ESP32
+- ESP32 Board Package
 - Blynk IoT Platform
+- Arduino Libraries:
+  - WiFi
+  - BlynkSimpleEsp32
+  - OneWire
+  - DallasTemperature
+  - Adafruit MPU6050
+  - Adafruit Sensor
+  - Adafruit INA219
 
-## Working Principle
+## 5. Pin Configuration
+
+| Component | ESP32 Pin |
+|---|---|
+| DS18B20 Data | GPIO 4 |
+| MPU6050 SDA | GPIO 21 |
+| MPU6050 SCL | GPIO 22 |
+| INA219 SDA | GPIO 21 |
+| INA219 SCL | GPIO 22 |
+| Relay IN | GPIO 23 |
+
+## 6. Working Principle
+
 1. ESP32 acts as the main controller.
-2. The temperature sensor monitors motor temperature.
-3. MPU6050 measures vibration.
-4. INA219 measures motor current.
+2. DS18B20 measures temperature.
+3. MPU6050 measures acceleration for vibration estimation.
+4. INA219 measures current consumption.
 5. ESP32 processes the sensor readings.
-6. Data is intended to be sent to the Blynk dashboard.
-7. The relay module is intended to control motor switching.
+6. Sensor values are configured to be sent to the Blynk dashboard.
+7. A relay module is used for motor ON/OFF control.
+8. Threshold values are defined in the program to identify possible abnormal conditions.
 
-## Project Status
-The project code and initial hardware setup have been prepared. Sensor integration and complete prototype validation are still in progress.
+## 7. Blynk Virtual Pin Configuration
 
-## Future Enhancements
-- Real-time motor monitoring.
+| Virtual Pin | Parameter |
+|---|---|
+| V0 | Temperature |
+| V1 | Vibration |
+| V2 | Motor Current |
+| V3 | Motor Health Status |
+| V4 | Motor ON/OFF Control |
+
+## 8. Threshold Values
+
+| Parameter | Configured Threshold |
+|---|---|
+| Temperature | 70 °C |
+| Vibration | 2.0 g |
+| Current | 2.0 A |
+
+These are initial software thresholds and require hardware testing and calibration.
+
+## 9. Project Status
+
+**Status: Work in Progress**
+
+The Arduino source code and initial hardware setup have been prepared.
+
+The following activities are pending further validation:
+
+- Sensor communication testing.
+- Relay module operation.
+- Blynk dashboard connectivity.
+- Complete hardware integration.
+- Motor health monitoring validation.
+
+The system has not yet been fully validated as a working prototype.
+
+## 10. Future Enhancements
+
+- Real-time motor condition monitoring.
+- Improved vibration analysis.
 - Automatic fault detection.
-- Mobile-based monitoring.
-- Abnormal condition alerts.
+- Mobile notifications for abnormal conditions.
+- Historical sensor data analysis.
 - Improved motor protection.
 
-## Repository Contents
-- Arduino source code
-- Circuit diagrams
-- Hardware photographs
-- Project documentation
+## 11. Repository Structure
 
-## Author
-Harshini
+```text
+ESP32-Motor-Health-Monitoring-System/
+│
+├── Motor_Health_Monitoring.ino
+├── README.md
+├── docs/
+└── images/
+```
 
-  
+## 12. Safety Note
+
+Hardware testing should be performed with suitable electrical protection. Mains-powered motor connections should only be handled under qualified supervision.
+
+## 13. Author
+
+**Harshini**
+
+Project: ESP32-Based Motor Health Monitoring System
+
+---
+
+*This repository is maintained for academic and educational purposes. Hardware validation and further improvements are in progress.*
