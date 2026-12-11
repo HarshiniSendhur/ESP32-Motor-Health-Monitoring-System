@@ -153,15 +153,16 @@ Project: ESP32-Based Motor Health Monitoring System
 ## Project Images
 
 ### 1. Circuit Diagram
-![Circuit Diagram](circuit_diagram.jpg)
+![Circuit Diagram](images/circuit_diagram.jpg)
 
 ### 2. Hardware Setup
-![Hardware Setup](hardware_setup.jpg)
+![Hardware Setup](images/hardware_setup.jpg)
 
 ### 3. Blynk IoT Dashboard – Online
-![Blynk Online](blynk_online.jpg)
+![Blynk Online](images/blynk_online.jpg)
 
 ### 4. Blynk IoT Dashboard – Offline
-![Blynk Offline](blynk_offline.jpg)
+![Blynk Offline](images/blynk_offline.jpg)
+
 
 :::
