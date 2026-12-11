@@ -91,19 +91,28 @@ These are initial software thresholds and require hardware testing and calibrati
 
 ## 9. Project Status
 
-**Status: Work in Progress**
+**Status: Hardware Integration and Testing**
 
-The Arduino source code and initial hardware setup have been prepared.
+The ESP32 firmware has been uploaded to the development board, and the relay module has been connected to the hardware setup.
 
-The following activities are pending further validation:
+An initial Blynk IoT dashboard demonstration has been captured, displaying motor temperature, vibration, current and motor status.
 
-- Sensor communication testing.
-- Relay module operation.
-- Blynk dashboard connectivity.
-- Complete hardware integration.
+### Completed Activities
+- ESP32 hardware setup.
+- Sensor interfacing and circuit development.
+- Arduino firmware development and upload.
+- Relay module hardware connection.
+- Initial Blynk IoT dashboard setup.
+- Project documentation and image uploads.
+
+### Ongoing Activities
+- Verification of individual sensor readings.
+- Relay switching functionality testing.
+- Sensor calibration and threshold validation.
+- Complete system integration testing.
 - Motor health monitoring validation.
 
-The system has not yet been fully validated as a working prototype.
+Full system performance and fault detection are still subject to further testing.
 
 ## 10. Future Enhancements
 
