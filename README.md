@@ -46,6 +46,24 @@ The project aims to support early identification of abnormal motor operating con
   - Adafruit MPU6050
   - Adafruit Sensor
   - Adafruit INA219
+ 
+## Required Libraries
+
+The following Arduino libraries are used in this project:
+
+- Blynk
+- OneWire
+- DallasTemperature
+- Adafruit MPU6050
+- Adafruit Unified Sensor
+- Adafruit INA219
+
+### Development Environment
+- Arduino IDE
+- ESP32 Board Package
+- Blynk IoT Platform
+
+Install the required libraries through the Arduino IDE Library Manager before compiling the firmware.
 
 ## 5. Pin Configuration
 
